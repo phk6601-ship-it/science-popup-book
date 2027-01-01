@@ -1,17 +1,35 @@
-# 입체 과학책 · 6학년 2학기 2. 물질의 연소
+# 물질의 연소 · 산소 천사와 함께하는 3D 과학 교과서
 
-| 폴더 | 내용 |
+초등 과학 6학년 「2. 물질의 연소」 웹 수업 자료
+
+**제작자: 대구강북초 박홍균**
+
+> ⓒ 2026~2027 대구강북초 박홍균. All rights reserved.
+>
+> **이 자료를 무단으로 복제하면 처벌될 수 있습니다.**
+
+## 이용 안내
+
+- **수업에서는 자유롭게 쓰셔도 됩니다.**
+- 수정해서 다시 올리거나 파는 것은 안 됩니다.
+
+## 수업 바로 가기
+
+| 차시 | 내용 |
 |---|---|
-| `index.html` | 목차 페이지 (네 페이지로 가는 링크) |
-| `lesson1-stations/` | 1차시 모둠 순환 실험실 (일곱 가지 물질 섞기, 개별 관찰 기록) |
-| `lesson1-textbook/` | 1차시 과학 교과서 38~39쪽 |
-| `lesson1-workbook/` | 1차시 실험관찰 22~23쪽 (직접 해 보기) |
-| `lesson2-textbook/` | 2차시 과학 교과서 40~41쪽 |
-| `lesson2-workbook/` | 2차시 실험관찰 24~25쪽 (직접 해 보기) |
+| [전체](https://phk6601-ship-it.github.io/science-popup-book/) | 표지와 목차 (학생용, 답 없음) |
+| [1차시](https://phk6601-ship-it.github.io/science-popup-book/1/) | 서로 다른 물질을 섞으면 어떻게 될까? |
+| [2차시](https://phk6601-ship-it.github.io/science-popup-book/2/) | 물질이 탈 때 어떤 현상이 나타날까? |
+| [3차시](https://phk6601-ship-it.github.io/science-popup-book/3/) | 물질이 타려면 무엇이 필요할까? |
+| [4차시](https://phk6601-ship-it.github.io/science-popup-book/4/) | 연소 후의 변화가 궁금해! |
+| [5차시](https://phk6601-ship-it.github.io/science-popup-book/5/) | 배운 내용 정리 |
+| [마무리 게임](https://phk6601-ship-it.github.io/science-popup-book/6/) | 등대지기 산소 천사 |
+| [일곱 가지 물질 섞기](https://phk6601-ship-it.github.io/science-popup-book/lesson1-stations/) | 1차시 모둠 순환 실험실 |
+| [예전 입체 과학책](https://phk6601-ship-it.github.io/science-popup-book/book/) | 2026년에 만든 교과서·실험관찰 입체책 (`lesson1-…` ~ `lesson4-…`) |
 
-## GitHub Pages로 공개하기
-1. 이 폴더의 파일을 저장소 맨 위(루트)에 그대로 올립니다.
-2. 저장소 **Settings → Pages**에서 Branch를 `main` / `/(root)`로 고르고 저장합니다.
-3. 잠시 뒤 `https://<아이디>.github.io/<저장소이름>/` 주소로 목차가 열립니다.
+## 함께 쓴 공개 자료
 
-3D 도구(three.js)는 cdn.jsdelivr.net에서, 글꼴은 Google Fonts에서 불러옵니다.
+아래 자료의 권리는 제작자에게 있으며, 위 저작권 표시의 대상이 아닙니다.
+
+- [three.js](https://github.com/mrdoob/three.js) (MIT License)
+- [Pretendard](https://github.com/orioncactus/pretendard) (SIL Open Font License 1.1)
